@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+Pillow
+numpy
+pandas
+tqdm
+accelerate
+safetensors
+datasets
+einops
+flash-attn
+triton 
